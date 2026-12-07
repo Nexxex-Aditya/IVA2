@@ -1,0 +1,1 @@
+"""Configurations in one place"""

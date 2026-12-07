@@ -1,0 +1,1 @@
+"""Data shared between agents during a run"""
