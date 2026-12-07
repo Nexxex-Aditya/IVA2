@@ -1,10 +1,10 @@
 [project]
 name = "iva2"
 version = "0.1.0"
-description = "Add your description here"
+description = "A Self Improving Multiagent System"
 readme = "README.md"
 authors = [
-    { email = "adityasamalprivatemail789@gmail.com" }
+    { email = "sinchan@google.com" }
 ]
 requires-python = ">=3.12"
 dependencies = []
